@@ -1,0 +1,81 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: #020617;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+}
+
+img {
+    animation: smoothImgFade 0.35s ease-out forwards;
+}
+
+@keyframes smoothImgFade {
+    from {
+        opacity: 0;
+        transform: scale(0.99);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#chatHistoryWindow {
+    display: flex;
+    flex-direction: column;
+}
+
+.self-start {
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+}
+
+.self-end {
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+
+.dashboard-card {
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.98), rgba(2, 6, 23, 0.98));
+    border: 1px solid rgba(30, 41, 59, 0.95);
+    border-radius: 1rem;
+}
+
+.image-box {
+    height: 9rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: rgba(2, 6, 23, 0.55);
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+@media (min-width: 1280px) {
+    .image-box {
+        height: 10rem;
+    }
+}

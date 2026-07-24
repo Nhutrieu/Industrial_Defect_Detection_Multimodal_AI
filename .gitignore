@@ -1,0 +1,10 @@
+data/
+models/
+runs/
+outputs/
+__pycache__/
+*.pyc
+.venv/
+src/app/static/uploads/
+src/app/uploads/
+.vscode/

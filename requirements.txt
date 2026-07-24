@@ -1,0 +1,17 @@
+torch>=1.12.0
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+Pillow
+ultralytics
+transformers
+ftfy
+sentence-transformers
+flask
+scikit-image
+timm
+
+# Run the app with:
+# python -m src.app.app

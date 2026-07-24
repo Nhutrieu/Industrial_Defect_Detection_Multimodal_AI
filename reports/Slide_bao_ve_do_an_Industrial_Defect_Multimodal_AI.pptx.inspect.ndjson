@@ -1,0 +1,170 @@
+{"kind":"deck","id":"pr/a430l6","name":"Deck"}
+{"kind":"layout","layoutId":"921fa22c-7dc1-4cbf-85a6-68a3acb0fb65","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"3d3d90f7-b6fa-4ff2-923e-63988785a4a8","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/ono23x","slide":1,"title":"ĐỒ ÁN TỐT NGHIỆP · 2026","textShapes":4}
+{"kind":"textbox","id":"sh/v614vqtk","slide":1,"name":"cover-eyebrow","text":"ĐỒ ÁN TỐT NGHIỆP · 2026","textPreview":"ĐỒ ÁN TỐT NGHIỆP · 2026","textChars":23,"textLines":1,"bbox":[48,38,520,28]}
+{"kind":"textbox","id":"sh/w7a5ova5","slide":1,"name":"cover-title","text":"Kiểm định lỗi công nghiệp\nbằng AI đa phương thức","textPreview":"Kiểm định lỗi công nghiệp | bằng AI đa phương thức","textChars":48,"textLines":2,"bbox":[48,205,1050,190]}
+{"kind":"shape","id":"sh/h8jmx0rq","slide":1,"name":"cover-accent","bbox":[48,448,290,0.01]}
+{"kind":"textbox","id":"sh/m18nils3","slide":1,"name":"cover-subtitle","text":"YOLO Detection · YOLOv8-Seg · Mask · Heatmap · AI Reasoning","textPreview":"YOLO Detection · YOLOv8-Seg · Mask · Heatmap · AI Reasoning","textChars":59,"textLines":1,"bbox":[48,488,1000,40]}
+{"kind":"textbox","id":"sh/72h4rqto","slide":1,"name":"cover-scope","text":"Hệ thống hỗ trợ 5 nhóm sản phẩm: Cable, Capsule, Metal Nut, Screw và Tile","textPreview":"Hệ thống hỗ trợ 5 nhóm sản phẩm: Cable, Capsule, Metal Nut, Screw và Tile","textChars":73,"textLines":1,"bbox":[48,620,940,32]}
+{"kind":"notes","id":"nt/ono23x","slide":1,"text":""}
+{"kind":"slide","id":"sl/86bapk","slide":2,"title":"INDUSTRIAL DEFECT · MULTIMODAL AI","textShapes":13}
+{"kind":"textbox","id":"sh/4b6d0fah","slide":2,"name":"eyebrow-2","text":"INDUSTRIAL DEFECT · MULTIMODAL AI","textPreview":"INDUSTRIAL DEFECT · MULTIMODAL AI","textChars":33,"textLines":1,"bbox":[48,24,650,24]}
+{"kind":"textbox","id":"sh/jqdc7a9w","slide":2,"name":"title-2","text":"Một ảnh cần trả lời ba câu hỏi QC","textPreview":"Một ảnh cần trả lời ba câu hỏi QC","textChars":33,"textLines":1,"bbox":[48,58,1178,72]}
+{"kind":"textbox","id":"sh/ip4vy5sb","slide":2,"name":"page-2","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1190,674,38,18]}
+{"kind":"shape","id":"sh/tgfedkre","slide":2,"name":"problem-rule","bbox":[48,174,1180,0.01]}
+{"kind":"textbox","id":"sh/sf6d4fat","slide":2,"name":"q1-num","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[54,220,110,64]}
+{"kind":"textbox","id":"sh/rexcba98","slide":2,"name":"q1-title","text":"Lỗi gì?","textPreview":"Lỗi gì?","textChars":7,"textLines":1,"bbox":[54,302,330,44]}
+{"kind":"textbox","id":"sh/6dov25sn","slide":2,"name":"q1-body","text":"Nhận dạng loại bất thường và độ tin cậy phát hiện.","textPreview":"Nhận dạng loại bất thường và độ tin cậy phát hiện.","textChars":50,"textLines":1,"bbox":[54,366,330,116]}
+{"kind":"shape","id":"sh/9kvu10ru","slide":2,"name":"problem-v1","bbox":[420,210,1,0.01]}
+{"kind":"textbox","id":"sh/8j2d8va9","slide":2,"name":"q2-num","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[466,220,110,64]}
+{"kind":"textbox","id":"sh/y9cfehg7","slide":2,"name":"q2-title","text":"Lỗi ở đâu?","textPreview":"Lỗi ở đâu?","textChars":10,"textLines":1,"bbox":[466,302,330,44]}
+{"kind":"textbox","id":"sh/zalw7mxc","slide":2,"name":"q2-body","text":"Tạo mask, heatmap và mô tả vị trí bằng trái – phải – giữa.","textPreview":"Tạo mask, heatmap và mô tả vị trí bằng trái – phải – giữa.","textChars":58,"textLines":1,"bbox":[466,366,330,116]}
+{"kind":"shape","id":"sh/0bexgryx","slide":2,"name":"problem-v2","bbox":[832,210,1,0.01]}
+{"kind":"textbox","id":"sh/lwne9wfi","slide":2,"name":"q3-num","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[878,220,110,64]}
+{"kind":"textbox","id":"sh/mxwfihg3","slide":2,"name":"q3-title","text":"Xử lý thế nào?","textPreview":"Xử lý thế nào?","textChars":14,"textLines":1,"bbox":[878,302,340,44]}
+{"kind":"textbox","id":"sh/ny5wbmxo","slide":2,"name":"q3-body","text":"Đánh giá PASS/FAIL, mức độ và đề xuất hành động cho QC.","textPreview":"Đánh giá PASS/FAIL, mức độ và đề xuất hành động cho QC.","textChars":55,"textLines":1,"bbox":[878,366,340,116]}
+{"kind":"textbox","id":"sh/8zexkry9","slide":2,"name":"problem-takeaway","text":"Mục tiêu: biến prediction thành thông tin mà người vận hành hiểu và sử dụng được.","textPreview":"Mục tiêu: biến prediction thành thông tin mà người vận hành hiểu và sử dụng được.","textChars":81,"textLines":1,"bbox":[54,570,1110,48]}
+{"kind":"notes","id":"nt/86bapk","slide":2,"text":""}
+{"kind":"slide","id":"sl/udcq1r","slide":3,"title":"INDUSTRIAL DEFECT · MULTIMODAL AI","textShapes":7}
+{"kind":"textbox","id":"sh/4321wru5","slide":3,"name":"eyebrow-3","text":"INDUSTRIAL DEFECT · MULTIMODAL AI","textPreview":"INDUSTRIAL DEFECT · MULTIMODAL AI","textChars":33,"textLines":1,"bbox":[48,24,650,24]}
+{"kind":"textbox","id":"sh/32tknmtk","slide":3,"name":"title-3","text":"Cùng một luồng kiểm định cho 5 nhóm sản phẩm","textPreview":"Cùng một luồng kiểm định cho 5 nhóm sản phẩm","textChars":44,"textLines":1,"bbox":[48,58,1178,72]}
+{"kind":"textbox","id":"sh/21kjuhcz","slide":3,"name":"page-3","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1190,674,38,18]}
+{"kind":"textbox","id":"sh/h0b2lcbe","slide":3,"name":"scope-label","text":"PHẠM VI","textPreview":"PHẠM VI","textChars":7,"textLines":1,"bbox":[52,174,250,26]}
+{"kind":"textbox","id":"sh/gz21s7ut","slide":3,"name":"scope-products","text":"Cable\nCapsule\nMetal Nut\nScrew\nTile","textPreview":"Cable | Capsule | Metal Nut | Screw | Tile","textChars":34,"textLines":5,"bbox":[52,218,360,330]}
+{"kind":"textbox","id":"sh/fy9kj2d8","slide":3,"name":"scope-body","text":"Mỗi nhóm dùng trọng số và ngưỡng confidence riêng, nhưng trả về cùng cấu trúc kết quả.","textPreview":"Mỗi nhóm dùng trọng số và ngưỡng confidence riêng, nhưng trả về cùng cấu trúc kết quả.","textChars":86,"textLines":1,"bbox":[52,565,470,70]}
+{"kind":"shape","id":"sh/ux0jqhc3","slide":3,"name":"scope-image-backing","bbox":[590,154,638,476]}
+{"kind":"textbox","id":"sh/lwv2xgbi","slide":3,"name":"scope-image-label","text":"Ví dụ đầu ra detection","textPreview":"Ví dụ đầu ra detection","textChars":22,"textLines":1,"bbox":[610,176,300,30]}
+{"kind":"image","id":"im/lgrq5cja","slide":3,"name":"","alt":"Ví dụ ảnh Metal Nut với bounding box detection","bbox":[610,216,596,390]}
+{"kind":"notes","id":"nt/udcq1r","slide":3,"text":""}
+{"kind":"slide","id":"sl/z8vtyp","slide":4,"title":"04","textShapes":19}
+{"kind":"textbox","id":"sh/54v6t83e","slide":4,"name":"page-4","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1190,674,38,18]}
+{"kind":"shape","id":"sh/i1k7yt43","slide":4,"name":"pipeline-connector","bbox":[154,333,968,0.01]}
+{"kind":"shape","id":"sh/32tory5o","slide":4,"name":"stage-panel-0","bbox":[50,254,204,160]}
+{"kind":"textbox","id":"sh/gz2pwjmx","slide":4,"name":"stage-num-0","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[66,270,48,28]}
+{"kind":"textbox","id":"sh/h0b6poni","slide":4,"name":"stage-title-0","text":"Ảnh đầu vào","textPreview":"Ảnh đầu vào","textChars":11,"textLines":1,"bbox":[66,310,172,36]}
+{"kind":"textbox","id":"sh/uxk7ut4r","slide":4,"name":"stage-body-0","text":"Upload + chọn sản phẩm","textPreview":"Upload + chọn sản phẩm","textChars":22,"textLines":1,"bbox":[66,362,172,34]}
+{"kind":"shape","id":"sh/vytony5c","slide":4,"name":"stage-panel-1","bbox":[289,254,204,160]}
+{"kind":"textbox","id":"sh/8bipsjm1","slide":4,"name":"stage-num-1","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[305,270,48,28]}
+{"kind":"textbox","id":"sh/tcb6lonm","slide":4,"name":"stage-title-1","text":"YOLO Detection","textPreview":"YOLO Detection","textChars":14,"textLines":1,"bbox":[305,310,172,36]}
+{"kind":"textbox","id":"sh/1kz6xozi","slide":4,"name":"stage-body-1","text":"BBox + confidence","textPreview":"BBox + confidence","textChars":17,"textLines":1,"bbox":[305,362,172,34]}
+{"kind":"shape","id":"sh/0jqp4jyx","slide":4,"name":"stage-panel-2","bbox":[528,254,204,160]}
+{"kind":"textbox","id":"sh/fihovehc","slide":4,"name":"stage-num-2","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[544,270,48,28]}
+{"kind":"textbox","id":"sh/eh8729g7","slide":4,"name":"stage-title-2","text":"YOLOv8-Seg","textPreview":"YOLOv8-Seg","textChars":10,"textLines":1,"bbox":[544,310,172,36]}
+{"kind":"textbox","id":"sh/tgz6t4zm","slide":4,"name":"stage-body-2","text":"Mask + diện tích","textPreview":"Mask + diện tích","textChars":16,"textLines":1,"bbox":[544,362,172,34]}
+{"kind":"shape","id":"sh/sfqp0zy1","slide":4,"name":"stage-panel-3","bbox":[767,254,204,160]}
+{"kind":"textbox","id":"sh/rehorehg","slide":4,"name":"stage-num-3","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[783,270,48,28]}
+{"kind":"textbox","id":"sh/6d87y9gv","slide":4,"name":"stage-title-3","text":"Heatmap","textPreview":"Heatmap","textChars":7,"textLines":1,"bbox":[783,310,172,36]}
+{"kind":"textbox","id":"sh/5cf6p4za","slide":4,"name":"stage-body-3","text":"Vùng bất thường","textPreview":"Vùng bất thường","textChars":15,"textLines":1,"bbox":[783,362,172,34]}
+{"kind":"shape","id":"sh/4b6pwzip","slide":4,"name":"stage-panel-4","bbox":[1006,254,204,160]}
+{"kind":"textbox","id":"sh/wvapczql","slide":4,"name":"stage-num-4","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1022,270,48,28]}
+{"kind":"textbox","id":"sh/xwj65476","slide":4,"name":"stage-title-4","text":"AI Reasoning","textPreview":"AI Reasoning","textChars":12,"textLines":1,"bbox":[1022,310,172,36]}
+{"kind":"textbox","id":"sh/ats7ap8v","slide":4,"name":"stage-body-4","text":"Báo cáo + VQA","textPreview":"Báo cáo + VQA","textChars":13,"textLines":1,"bbox":[1022,362,172,34]}
+{"kind":"textbox","id":"sh/vu1o3up0","slide":4,"name":"pipeline-takeaway","text":"Đầu ra cuối cùng gồm ảnh detection, mask, heatmap, tỷ lệ vùng lỗi, mức độ và câu trả lời theo ngữ cảnh.","textPreview":"Đầu ra cuối cùng gồm ảnh detection, mask, heatmap, tỷ lệ vùng lỗi, mức độ và câu trả lời theo ngữ cảnh.","textChars":103,"textLines":1,"bbox":[82,526,1116,76]}
+{"kind":"textbox","id":"sh/8rap8zqp","slide":4,"name":"eyebrow-overlay-4","text":"INDUSTRIAL DEFECT · MULTIMODAL AI","textPreview":"INDUSTRIAL DEFECT · MULTIMODAL AI","textChars":33,"textLines":1,"bbox":[48,24,650,24]}
+{"kind":"textbox","id":"sh/9sj61k7a","slide":4,"name":"title-overlay-4","text":"Pipeline kết hợp thị giác máy tính và AI reasoning","textPreview":"Pipeline kết hợp thị giác máy tính và AI reasoning","textChars":50,"textLines":1,"bbox":[48,58,1178,72]}
+{"kind":"notes","id":"nt/z8vtyp","slide":4,"text":""}
+{"kind":"slide","id":"sl/k88r3p","slide":5,"title":"INDUSTRIAL DEFECT · MULTIMODAL AI","textShapes":10}
+{"kind":"textbox","id":"sh/wv6dob2d","slide":5,"name":"eyebrow-5","text":"INDUSTRIAL DEFECT · MULTIMODAL AI","textPreview":"INDUSTRIAL DEFECT · MULTIMODAL AI","textChars":33,"textLines":1,"bbox":[48,24,650,24]}
+{"kind":"textbox","id":"sh/budcf61s","slide":5,"name":"title-5","text":"YOLOv8-Seg được chọn để tạo mask trực tiếp","textPreview":"YOLOv8-Seg được chọn để tạo mask trực tiếp","textChars":42,"textLines":1,"bbox":[48,58,1178,72]}
+{"kind":"textbox","id":"sh/at4bmlk7","slide":5,"name":"page-5","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1190,674,38,18]}
+{"kind":"textbox","id":"sh/9svudgjm","slide":5,"name":"detection-heading","text":"Detection","textPreview":"Detection","textChars":9,"textLines":1,"bbox":[54,202,475,48]}
+{"kind":"textbox","id":"sh/ormtkb21","slide":5,"name":"detection-copy","text":"Trả lời nhanh vùng nào có lỗi bằng bounding box và confidence.","textPreview":"Trả lời nhanh vùng nào có lỗi bằng bounding box và confidence.","textChars":62,"textLines":1,"bbox":[54,274,475,92]}
+{"kind":"textbox","id":"sh/nqdcb61w","slide":5,"name":"detection-limitation","text":"Phù hợp quyết định PASS/FAIL ban đầu, nhưng bbox không phản ánh chính xác biên lỗi.","textPreview":"Phù hợp quyết định PASS/FAIL ban đầu, nhưng bbox không phản ánh chính xác biên lỗi.","textChars":83,"textLines":1,"bbox":[54,392,475,104]}
+{"kind":"shape","id":"sh/mp4bi1kb","slide":5,"name":"choice-divider","bbox":[608,176,1,0.01]}
+{"kind":"textbox","id":"sh/1ovu9wjq","slide":5,"name":"seg-heading","text":"Segmentation","textPreview":"Segmentation","textChars":12,"textLines":1,"bbox":[674,202,520,48]}
+{"kind":"textbox","id":"sh/032tgr25","slide":5,"name":"seg-copy","text":"Tạo mask theo pixel để tính diện tích và sinh heatmap trực quan.","textPreview":"Tạo mask theo pixel để tính diện tích và sinh heatmap trực quan.","textChars":64,"textLines":1,"bbox":[674,274,520,92]}
+{"kind":"textbox","id":"sh/mh4fy9sv","slide":5,"name":"seg-benefit","text":"YOLOv8-Seg giữ tốc độ gần real-time và tích hợp trực tiếp với pipeline YOLO hiện có.","textPreview":"YOLOv8-Seg giữ tốc độ gần real-time và tích hợp trực tiếp với pipeline YOLO hiện có.","textChars":84,"textLines":1,"bbox":[674,392,520,104]}
+{"kind":"shape","id":"sh/7idg7etg","slide":5,"name":"choice-callout","bbox":[54,568,1140,56]}
+{"kind":"textbox","id":"sh/8jmx0za1","slide":5,"name":"choice-callout-text","text":"U-Net vẫn là hướng đối chứng; mô hình chính của demo là YOLOv8-Seg theo từng sản phẩm.","textPreview":"U-Net vẫn là hướng đối chứng; mô hình chính của demo là YOLOv8-Seg theo từng sản phẩm.","textChars":86,"textLines":1,"bbox":[78,583,1090,28]}
+{"kind":"notes","id":"nt/k88r3p","slide":5,"text":""}
+{"kind":"slide","id":"sl/lc4jjb","slide":6,"title":"06","textShapes":10}
+{"kind":"textbox","id":"sh/vq94betg","slide":6,"name":"page-6","text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1190,674,38,18]}
+{"kind":"shape","id":"sh/gril4ju1","slide":6,"name":"training-line","bbox":[116,350,1048,0.01]}
+{"kind":"shape","id":"sh/hsrmdob6","slide":6,"name":"milestone-dot-0","bbox":[112,339,22,22]}
+{"kind":"textbox","id":"sh/6lg3y9cj","slide":6,"name":"milestone-label-0","text":"DỮ LIỆU","textPreview":"DỮ LIỆU","textChars":7,"textLines":1,"bbox":[112,285,250,28]}
+{"kind":"textbox","id":"sh/7mpk7et4","slide":6,"name":"milestone-body-0","text":"Chuyển MVTec ground-truth sang định dạng YOLO polygon.","textPreview":"Chuyển MVTec ground-truth sang định dạng YOLO polygon.","textChars":54,"textLines":1,"bbox":[112,397,300,125]}
+{"kind":"shape","id":"sh/8nyl0jup","slide":6,"name":"milestone-dot-1","bbox":[486,339,22,22]}
+{"kind":"textbox","id":"sh/torm9oba","slide":6,"name":"milestone-label-1","text":"HUẤN LUYỆN","textPreview":"HUẤN LUYỆN","textChars":10,"textLines":1,"bbox":[486,285,250,28]}
+{"kind":"textbox","id":"sh/yxg3upcn","slide":6,"name":"milestone-body-1","text":"60 epoch cho Cable, Capsule, Metal Nut và Screw.","textPreview":"60 epoch cho Cable, Capsule, Metal Nut và Screw.","textChars":48,"textLines":1,"bbox":[486,397,300,125]}
+{"kind":"shape","id":"sh/jypk3ut8","slide":6,"name":"milestone-dot-2","bbox":[860,339,22,22]}
+{"kind":"textbox","id":"sh/vmd8za5s","slide":6,"name":"milestone-label-2","text":"TÍCH HỢP","textPreview":"TÍCH HỢP","textChars":8,"textLines":1,"bbox":[860,285,250,28]}
+{"kind":"textbox","id":"sh/ul4rq5o7","slide":6,"name":"milestone-body-2","text":"Lưu best.pt riêng và tự chọn model theo sản phẩm.","textPreview":"Lưu best.pt riêng và tự chọn model theo sản phẩm.","textChars":49,"textLines":1,"bbox":[860,397,300,125]}
+{"kind":"textbox","id":"sh/h8vq1kny","slide":6,"name":"training-note","text":"Tile tiếp tục dùng model segmentation đã có trong hệ thống.","textPreview":"Tile tiếp tục dùng model segmentation đã có trong hệ thống.","textChars":59,"textLines":1,"bbox":[112,580,1030,32]}
+{"kind":"textbox","id":"sh/wnm9sfmd","slide":6,"name":"eyebrow-overlay-6","text":"INDUSTRIAL DEFECT · MULTIMODAL AI","textPreview":"INDUSTRIAL DEFECT · MULTIMODAL AI","textChars":33,"textLines":1,"bbox":[48,24,650,24]}
+{"kind":"textbox","id":"sh/jax83u54","slide":6,"name":"title-overlay-6","text":"Bốn mô hình segmentation được huấn luyện trên mask thật","textPreview":"Bốn mô hình segmentation được huấn luyện trên mask thật","textChars":55,"textLines":1,"bbox":[48,58,1178,72]}
+{"kind":"notes","id":"nt/lc4jjb","slide":6,"text":""}
+{"kind":"slide","id":"sl/7wbkbj","slide":7,"title":"INDUSTRIAL DEFECT · MULTIMODAL AI","textShapes":10}
+{"kind":"textbox","id":"sh/1cji9cji","slide":7,"name":"eyebrow-7","text":"INDUSTRIAL DEFECT · MULTIMODAL AI","textPreview":"INDUSTRIAL DEFECT · MULTIMODAL AI","textChars":33,"textLines":1,"bbox":[48,24,650,24]}
+{"kind":"textbox","id":"sh/e9szexkr","slide":7,"name":"title-7","text":"Metal Nut đạt kết quả tốt nhất: Mask mAP50 = 0,915","textPreview":"Metal Nut đạt kết quả tốt nhất: Mask mAP50 = 0,915","textChars":50,"textLines":1,"bbox":[48,58,1178,72]}
+{"kind":"textbox","id":"sh/fa10721c","slide":7,"name":"page-7","text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1190,674,38,18]}
+{"kind":"shape","id":"sh/ofuhkr29","slide":7,"name":"metrics-callout-1","bbox":[820,170,390,120]}
+{"kind":"textbox","id":"sh/pg3idwje","slide":7,"name":"metric-stat-1","text":"0,648","textPreview":"0,648","textChars":5,"textLines":1,"bbox":[846,190,140,48]}
+{"kind":"textbox","id":"sh/2dszihk3","slide":7,"name":"metric-label-1","text":"Mask mAP50–95 của Metal Nut","textPreview":"Mask mAP50–95 của Metal Nut","textChars":27,"textLines":1,"bbox":[846,244,320,28]}
+{"kind":"shape","id":"sh/ne10bm1o","slide":7,"name":"metrics-callout-2","bbox":[820,314,390,120]}
+{"kind":"textbox","id":"sh/4jqh8n2p","slide":7,"name":"metric-stat-2","text":"0,641","textPreview":"0,641","textChars":5,"textLines":1,"bbox":[846,334,140,48]}
+{"kind":"textbox","id":"sh/5kzi1s3a","slide":7,"name":"metric-label-2","text":"Cable đứng thứ hai về Mask mAP50","textPreview":"Cable đứng thứ hai về Mask mAP50","textChars":32,"textLines":1,"bbox":[846,388,320,28]}
+{"kind":"textbox","id":"sh/t0vm5kfa","slide":7,"name":"metrics-meaning-title","text":"Ý nghĩa","textPreview":"Ý nghĩa","textChars":7,"textLines":1,"bbox":[820,480,160,30]}
+{"kind":"textbox","id":"sh/szm5cfyp","slide":7,"name":"metrics-meaning","text":"Mô hình nhận vùng lỗi Metal Nut ổn định nhất. Capsule và Screw cần tăng dữ liệu và cải thiện recall.","textPreview":"Mô hình nhận vùng lỗi Metal Nut ổn định nhất. Capsule và Screw cần tăng dữ liệu và cải thiện recall.","textChars":100,"textLines":1,"bbox":[820,526,390,98]}
+{"kind":"textbox","id":"sh/ryd43axk","slide":7,"name":"metrics-source","text":"Nguồn: validation từ best.pt của bốn lần huấn luyện","textPreview":"Nguồn: validation từ best.pt của bốn lần huấn luyện","textChars":51,"textLines":1,"bbox":[52,654,620,18]}
+{"kind":"chart","id":"ch/ilo72hcv","slide":7,"name":"","chartType":"bar","bbox":[42,154,730,490]}
+{"kind":"notes","id":"nt/7wbkbj","slide":7,"text":""}
+{"kind":"slide","id":"sl/tzs2yh","slide":8,"title":"08","textShapes":8}
+{"kind":"textbox","id":"sh/w3e10zqh","slide":8,"name":"page-8","text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1190,674,38,18]}
+{"kind":"shape","id":"sh/v2l07u9c","slide":8,"name":"curve-callout-1","bbox":[920,176,290,150]}
+{"kind":"textbox","id":"sh/uhcjy98r","slide":8,"name":"curve-stat-1","text":"0,914","textPreview":"0,914","textChars":5,"textLines":1,"bbox":[948,198,160,48]}
+{"kind":"textbox","id":"sh/9g3i54r6","slide":8,"name":"curve-label-1","text":"Metal Nut tại epoch 60","textPreview":"Metal Nut tại epoch 60","textChars":22,"textLines":1,"bbox":[948,260,230,28]}
+{"kind":"shape","id":"sh/8fu1wzql","slide":8,"name":"curve-callout-2","bbox":[920,356,290,150]}
+{"kind":"textbox","id":"sh/7el03u90","slide":8,"name":"curve-stat-2","text":"≈ 50","textPreview":"≈ 50","textChars":4,"textLines":1,"bbox":[948,378,160,48]}
+{"kind":"textbox","id":"sh/mdcjup8f","slide":8,"name":"curve-label-2","text":"epoch bắt đầu ổn định","textPreview":"epoch bắt đầu ổn định","textChars":21,"textLines":1,"bbox":[948,440,230,28]}
+{"kind":"textbox","id":"sh/dc72hora","slide":8,"name":"curve-meaning","text":"Dao động ở Cable, Capsule và Screw cho thấy dữ liệu lỗi vẫn còn hạn chế.","textPreview":"Dao động ở Cable, Capsule và Screw cho thấy dữ liệu lỗi vẫn còn hạn chế.","textChars":72,"textLines":1,"bbox":[920,542,290,78]}
+{"kind":"textbox","id":"sh/e1c3mlc7","slide":8,"name":"eyebrow-overlay-8","text":"INDUSTRIAL DEFECT · MULTIMODAL AI","textPreview":"INDUSTRIAL DEFECT · MULTIMODAL AI","textChars":33,"textLines":1,"bbox":[48,24,650,24]}
+{"kind":"textbox","id":"sh/z2lkvqts","slide":8,"name":"title-overlay-8","text":"Các mô hình hội tụ rõ sau khoảng 50 epoch","textPreview":"Các mô hình hội tụ rõ sau khoảng 50 epoch","textChars":41,"textLines":1,"bbox":[48,58,1178,72]}
+{"kind":"chart","id":"ch/kjit0bqp","slide":8,"name":"","chartType":"line","bbox":[42,156,820,510]}
+{"kind":"notes","id":"nt/tzs2yh","slide":8,"text":""}
+{"kind":"slide","id":"sl/02jrye","slide":9,"title":"INDUSTRIAL DEFECT · MULTIMODAL AI","textShapes":6}
+{"kind":"textbox","id":"sh/ehcz25gj","slide":9,"name":"eyebrow-9","text":"INDUSTRIAL DEFECT · MULTIMODAL AI","textPreview":"INDUSTRIAL DEFECT · MULTIMODAL AI","textChars":33,"textLines":1,"bbox":[48,24,650,24]}
+{"kind":"textbox","id":"sh/1k3yx0fa","slide":9,"name":"title-9","text":"Prediction trở thành bằng chứng QC dễ hiểu","textPreview":"Prediction trở thành bằng chứng QC dễ hiểu","textChars":42,"textLines":1,"bbox":[48,58,1178,72]}
+{"kind":"textbox","id":"sh/0juh4vyp","slide":9,"name":"page-9","text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1190,674,38,18]}
+{"kind":"textbox","id":"sh/relgrqx8","slide":9,"name":"demo-intro","text":"Một lần quét tạo ra bốn lớp thông tin:","textPreview":"Một lần quét tạo ra bốn lớp thông tin:","textChars":38,"textLines":1,"bbox":[52,194,430,36]}
+{"kind":"textbox","id":"sh/qdczylgn","slide":9,"name":"demo-list","text":"01  Ảnh gốc\n02  Detection + confidence\n03  Segmentation mask\n04  Heatmap vùng ảnh hưởng","textPreview":"01  Ảnh gốc | 02  Detection + confidence | 03  Segmentation mask | 04  Heatmap vùng ảnh hưởng","textChars":87,"textLines":4,"bbox":[52,258,430,180]}
+{"kind":"shape","id":"sh/dg3yt0fe","slide":9,"name":"demo-callout","bbox":[52,494,430,104]}
+{"kind":"textbox","id":"sh/sfuh0vyt","slide":9,"name":"demo-callout-text","text":"Mask thật được dùng để tính pixel và tỷ lệ diện tích lỗi.","textPreview":"Mask thật được dùng để tính pixel và tỷ lệ diện tích lỗi.","textChars":57,"textLines":1,"bbox":[76,518,382,58]}
+{"kind":"shape","id":"sh/ba503axc","slide":9,"name":"demo-image-backing","bbox":[560,150,650,500]}
+{"kind":"image","id":"im/fq1kvqp4","slide":9,"name":"","alt":"Ảnh Metal Nut gồm ảnh gốc, detection, segmentation mask và heatmap","bbox":[578,164,614,472]}
+{"kind":"notes","id":"nt/02jrye","slide":9,"text":""}
+{"kind":"slide","id":"sl/5xhb10","slide":10,"title":"10","textShapes":8}
+{"kind":"textbox","id":"sh/szql4fe9","slide":10,"name":"page-10","text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1190,674,38,18]}
+{"kind":"textbox","id":"sh/ryh4baxo","slide":10,"name":"speed-best","text":"21,1 ms","textPreview":"21,1 ms","textChars":7,"textLines":1,"bbox":[868,206,300,58]}
+{"kind":"textbox","id":"sh/6x8325wj","slide":10,"name":"speed-best-label","text":"Metal Nut — nhanh nhất","textPreview":"Metal Nut — nhanh nhất","textChars":22,"textLines":1,"bbox":[868,276,300,32]}
+{"kind":"textbox","id":"sh/1ojmhkf6","slide":10,"name":"speed-max","text":"49,2 ms","textPreview":"49,2 ms","textChars":7,"textLines":1,"bbox":[868,374,300,58]}
+{"kind":"textbox","id":"sh/gnal8fel","slide":10,"name":"speed-max-label","text":"Cable — thời gian cao nhất","textPreview":"Cable — thời gian cao nhất","textChars":26,"textLines":1,"bbox":[868,444,300,32]}
+{"kind":"textbox","id":"sh/fm14fax0","slide":10,"name":"speed-note","text":"Benchmark median sau warmup, 3 lần lặp. Thời gian chưa gồm gọi Gemini qua mạng.","textPreview":"Benchmark median sau warmup, 3 lần lặp. Thời gian chưa gồm gọi Gemini qua mạng.","textChars":79,"textLines":1,"bbox":[868,540,310,78]}
+{"kind":"textbox","id":"sh/hsz250fm","slide":10,"name":"eyebrow-overlay-10","text":"INDUSTRIAL DEFECT · MULTIMODAL AI","textPreview":"INDUSTRIAL DEFECT · MULTIMODAL AI","textChars":33,"textLines":1,"bbox":[48,24,650,24]}
+{"kind":"textbox","id":"sh/wr6lwve1","slide":10,"name":"title-overlay-10","text":"Pipeline phản hồi trong 21–49 ms trên RTX 4050","textPreview":"Pipeline phản hồi trong 21–49 ms trên RTX 4050","textChars":46,"textLines":1,"bbox":[48,58,1178,72]}
+{"kind":"chart","id":"ch/a94nul4n","slide":10,"name":"","chartType":"bar","bbox":[54,166,740,480]}
+{"kind":"notes","id":"nt/5xhb10","slide":10,"text":""}
+{"kind":"slide","id":"sl/js5h2h","slide":11,"title":"INDUSTRIAL DEFECT · MULTIMODAL AI","textShapes":10}
+{"kind":"textbox","id":"sh/atsnipoz","slide":11,"name":"eyebrow-11","text":"INDUSTRIAL DEFECT · MULTIMODAL AI","textPreview":"INDUSTRIAL DEFECT · MULTIMODAL AI","textChars":33,"textLines":1,"bbox":[48,24,650,24]}
+{"kind":"textbox","id":"sh/xwj6dkna","slide":11,"name":"title-11","text":"AI trả lời theo dữ liệu quét, không tự bịa kết quả","textPreview":"AI trả lời theo dữ liệu quét, không tự bịa kết quả","textChars":50,"textLines":1,"bbox":[48,58,1178,72]}
+{"kind":"textbox","id":"sh/cva5kf6p","slide":11,"name":"page-11","text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1190,674,38,18]}
+{"kind":"textbox","id":"sh/zy1ofu5g","slide":11,"name":"ai-context-label","text":"NGỮ CẢNH ĐƯỢC GỬI CHO AI","textPreview":"NGỮ CẢNH ĐƯỢC GỬI CHO AI","textChars":24,"textLines":1,"bbox":[54,174,480,28]}
+{"kind":"textbox","id":"sh/yxsnmpov","slide":11,"name":"ai-context","text":"Sản phẩm: metal_nut\nKết quả: FAIL\nLỗi chính: metal_nut_defect\nMức độ: HIGH\nVị trí: chính giữa ảnh\nMask area: dữ liệu thực","textPreview":"Sản phẩm: metal_nut | Kết quả: FAIL | Lỗi chính: metal_nut_defect | Mức độ: HIGH | Vị trí: chính giữa ảnh | Mask area: dữ liệu thực","textChars":121,"textLines":6,"bbox":[54,230,470,260]}
+{"kind":"shape","id":"sh/l036h4nm","slide":11,"name":"ai-divider","bbox":[606,166,1,0.01]}
+{"kind":"textbox","id":"sh/kza5oz61","slide":11,"name":"ai-question-label","text":"CÂU HỎI NGƯỜI DÙNG","textPreview":"CÂU HỎI NGƯỜI DÙNG","textChars":18,"textLines":1,"bbox":[664,174,500,28]}
+{"kind":"textbox","id":"sh/72loje5c","slide":11,"name":"ai-question","text":"“Lỗi nằm bên nào vậy?”","textPreview":"“Lỗi nằm bên nào vậy?”","textChars":22,"textLines":1,"bbox":[664,224,520,48]}
+{"kind":"textbox","id":"sh/m1cnq9or","slide":11,"name":"ai-answer-label","text":"CÂU TRẢ LỜI","textPreview":"CÂU TRẢ LỜI","textChars":11,"textLines":1,"bbox":[664,324,500,28]}
+{"kind":"shape","id":"sh/crepc3mp","slide":11,"name":"ai-answer-panel","bbox":[664,374,520,144]}
+{"kind":"textbox","id":"sh/xsnql83a","slide":11,"name":"ai-answer","text":"Vùng lỗi nằm ở chính giữa ảnh. Hệ thống mô tả bằng trái – phải – trên – dưới thay vì đọc tọa độ bbox khó hiểu.","textPreview":"Vùng lỗi nằm ở chính giữa ảnh. Hệ thống mô tả bằng trái – phải – trên – dưới thay vì đọc tọa độ bbox khó hiểu.","textChars":110,"textLines":1,"bbox":[690,402,468,90]}
+{"kind":"textbox","id":"sh/apw7ad4z","slide":11,"name":"ai-fallback","text":"Nếu Gemini chưa cấu hình, backend vẫn có câu trả lời fallback theo cùng context.","textPreview":"Nếu Gemini chưa cấu hình, backend vẫn có câu trả lời fallback theo cùng context.","textChars":80,"textLines":1,"bbox":[664,566,520,52]}
+{"kind":"notes","id":"nt/js5h2h","slide":11,"text":""}
+{"kind":"slide","id":"sl/nn5j5u","slide":12,"title":"KẾT LUẬN","textShapes":7}
+{"kind":"textbox","id":"sh/h8rih4nq","slide":12,"name":"conclusion-label","text":"KẾT LUẬN","textPreview":"KẾT LUẬN","textChars":8,"textLines":1,"bbox":[48,40,250,28]}
+{"kind":"textbox","id":"sh/u50zm94z","slide":12,"name":"conclusion-title","text":"Hệ thống đã sẵn sàng\ncho buổi demo đồ án","textPreview":"Hệ thống đã sẵn sàng | cho buổi demo đồ án","textChars":40,"textLines":2,"bbox":[48,180,1040,160]}
+{"kind":"shape","id":"sh/f690fe5k","slide":12,"name":"conclusion-accent","bbox":[48,386,300,0.01]}
+{"kind":"textbox","id":"sh/4b21sjm1","slide":12,"name":"done-label","text":"Đã hoàn thành","textPreview":"Đã hoàn thành","textChars":13,"textLines":1,"bbox":[48,438,260,32]}
+{"kind":"textbox","id":"sh/pwbilonm","slide":12,"name":"done-copy","text":"Detection · Mask thật · Heatmap · Báo cáo QC · Hỏi đáp theo context","textPreview":"Detection · Mask thật · Heatmap · Báo cáo QC · Hỏi đáp theo context","textChars":67,"textLines":1,"bbox":[48,484,760,64]}
+{"kind":"textbox","id":"sh/29kzq94b","slide":12,"name":"next-label","text":"Hướng phát triển","textPreview":"Hướng phát triển","textChars":16,"textLines":1,"bbox":[850,438,300,32]}
+{"kind":"textbox","id":"sh/3at0je5w","slide":12,"name":"next-copy","text":"Tăng dữ liệu lỗi nhỏ\nCân bằng recall giữa sản phẩm\nKiểm thử trên camera dây chuyền","textPreview":"Tăng dữ liệu lỗi nhỏ | Cân bằng recall giữa sản phẩm | Kiểm thử trên camera dây chuyền","textChars":82,"textLines":3,"bbox":[850,484,360,104]}
+{"kind":"textbox","id":"sh/kfyhgf6x","slide":12,"name":"conclusion-message","text":"Thông điệp chính: mô hình không chỉ khoanh lỗi — hệ thống còn giải thích vị trí, mức độ và hành động tiếp theo.","textPreview":"Thông điệp chính: mô hình không chỉ khoanh lỗi — hệ thống còn giải thích vị trí, mức độ và hành động tiếp theo.","textChars":111,"textLines":1,"bbox":[48,628,1110,42]}
+{"kind":"notes","id":"nt/nn5j5u","slide":12,"text":""}
